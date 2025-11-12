@@ -9,8 +9,8 @@ jobs:
     steps:
       - name: Pull and Save Docker Image
         run: |
-          docker pull signalwire/freeswitch:latest
-          docker save signalwire/freeswitch:latest -o freeswitch.tar
+          docker pull signalwire/freeswitch:1.10-stable
+          docker save signalwire/freeswitch:1.10-stable -o freeswitch.tar
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
